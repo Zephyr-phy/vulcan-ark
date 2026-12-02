@@ -1,48 +1,51 @@
-# vulcan-ark
+# Vulcan Ark
 
-# Vulcan Ark (FoNS-MAD Stage 1)
+Vulcan Ark is a FoNS-MAD project exploring situational awareness for firefighters in low-visibility, GPS-denied environments. This repository contains a public project website, a **simulation-only** ground-station prototype, and selected project proposals. It is a research prototype, not a field-ready safety system.
 
-Vulcan Ark is a concept-stage project for the FoNS-MAD competition (Stage 1).
-Goal: enable resilient situational awareness in low-visibility, GPS-denied firegrounds by combining sensing, localization, and risk overlay.
+## Repository map
 
-## What’s in this repo (Stage 1)
-- Proposal versions and submission-ready PDFs
-- Technical scoping notes (software/hardware/research)
-- Project tracking (issues, milestones, meeting notes)
+| Path | Purpose | Status |
+| --- | --- | --- |
+| [`apps/website`](apps/website) | Next.js project website | Starter site |
+| [`apps/ground-station`](apps/ground-station) | FastAPI telemetry simulator and Three.js dashboard | Local demo using generated data |
+| [`docs/architecture.md`](docs/architecture.md) | Current prototype architecture and limitations | Documentation |
+| [`docs/proposals`](docs/proposals) | Selected FoNS-MAD proposal documents | Project record |
 
-## Current Stage
-- Stage 1: proposal + feasibility scoping + evaluation plan
+## Run the ground-station demo
 
-## Key Deliverables (Stage 1)
-- [ ] Proposal (PDF) – submission-ready
-- [ ] 1-page system architecture diagram
-- [ ] Evaluation metrics + test scenarios (table)
-- [ ] Risk register (top technical + deployment risks)
+Requirements: Python 3, Node.js, and npm. Run these commands in separate terminals:
 
-## Repository Structure
-- `docs/proposal/`          proposal source & PDFs
-- `docs/figures/`           diagrams (architecture, flowcharts)
-- `docs/meeting-notes/`     dated notes and decisions
-- `deliverables/`           frozen submission packages (PDFs)
-- `src/`                    prototype code (later stages)
-- `hardware/`               BOM, schematics, enclosure notes (later stages)
+```powershell
+cd apps/ground-station/backend
+python -m venv .venv
+.\.venv\Scripts\python -m pip install -r requirements.txt
+.\.venv\Scripts\python -m uvicorn app:app --host 127.0.0.1 --port 8000
+```
 
-## Workflow
-- Use Issues to propose tasks and track progress
-- Use Pull Requests for any changes to `main`
-- Tag or Release each submission (e.g., `stage1-v1.3`)
+```powershell
+cd apps/ground-station/frontend
+npm ci
+npm run dev
+```
 
-## Team
-- Maintainer/Editor: <Your Name>
-- Contributors: <Member A>, <Member B>, <Member C>
+Open the Vite URL shown in the terminal. The backend sends generated telemetry over `/ws/telemetry`; no real sensors or responders are connected.
 
-## Local project materials
+## Run the website
 
-- `Stage 1/`: research, surveys, proposals, and references.
-- `Stage 2/ground-station/`: ground station application.
-- `Stage 2/vulcan-ark-site/`: project website.
-- `Stage 2/vulcan-ark-ugv/`: vehicle design, electronics, firmware, and documentation.
-- `Stage 2/PPT_slides/`: presentation source and supporting resources.
-- `Stage 2/Submission/`: submission materials.
+```powershell
+cd apps/website
+npm ci
+npm run dev
+```
 
-Large presentation videos and downloaded third-party CAD/source archives are excluded from Git. Review third-party licenses and personal information before publishing project documents.
+Open `http://localhost:3000`. Edit the site copy in `apps/website/content/site.ts`.
+
+## Scope and limitations
+
+The ground station visualizes simulated passability, hazard, team, and victim layers. Its positions, risk levels, and confidence values are generated for demonstration. Do not use it for operational decisions. The proposals describe research goals and should not be read as evidence that all described capabilities have been built.
+
+Large presentation footage, downloaded third-party CAD/source archives, private working files, duplicate packages, and empty design placeholders are intentionally absent from this repository.
+
+## Project status
+
+The website and ground-station prototype can be run locally. Hardware integration, validated localization, and fireground testing remain future work.

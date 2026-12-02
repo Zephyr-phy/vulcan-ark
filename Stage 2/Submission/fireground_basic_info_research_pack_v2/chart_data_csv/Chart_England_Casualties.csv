@@ -1,7 +1,0 @@
-﻿Chart-ready data: England fire casualties,,,,
-,,,,
-Metric,Value,Unit,Source,URL
-Fire-related fatalities,=Incident_Stats!E10,=Incident_Stats!F10,=Incident_Stats!I10,=Incident_Stats!J10
-Dwelling fire fatalities,=Incident_Stats!E11,=Incident_Stats!F11,=Incident_Stats!I11,=Incident_Stats!J11
-Non-fatal casualties,=Incident_Stats!E12,=Incident_Stats!F12,=Incident_Stats!I12,=Incident_Stats!J12
-Hospital-treated casualties,=Incident_Stats!E13,=Incident_Stats!F13,=Incident_Stats!I13,=Incident_Stats!J13

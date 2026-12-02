@@ -1,5 +1,0 @@
-﻿Chart-ready data: US fire impact comparison,,,,,
-,,,,,
-Category,Deaths,Injuries,Property Damage (USD bn),Source,URL
-All fires,=Incident_Stats!E3,=Incident_Stats!E4,=Incident_Stats!E5,=Incident_Stats!I2,=Incident_Stats!J2
-Home structure fires,=Incident_Stats!E7,=Incident_Stats!E8,=Incident_Stats!E9,=Incident_Stats!I6,=Incident_Stats!J6
