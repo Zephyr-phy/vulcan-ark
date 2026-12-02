@@ -1,0 +1,8 @@
+﻿Chart_ID,Chart_Type,Primary_Sheet,What_to_show,Build_note
+Chart 1,Clustered bar,Incident_Stats,Compare US 2023 all-fire vs home-fire deaths/injuries/property loss,Filter Geography=United States; use Category and Metric; Value on Y
+Chart 2,Clustered bar,Incident_Stats,Compare England 2024 fatalities / non-fatal casualties / hospital-treated casualties,Filter Geography=England; use Metric and Value
+Chart 3,Bar,Incident_Stats,Post-earthquake fire scenarios (HayWired / 1906 / ShakeOut),Use earthquake/fire historical rows only
+Chart 4,Column,Fire_Environment,Modern vs legacy flashover times,Use synthetic and natural furnishing experiment rows
+Chart 5,Bar,Smoke_Toxic_Gases,IDLH thresholds of major toxic gases,Use rows where Metric=IDLH
+Chart 6,Bar,Sensors_Materials,Sensor operating limits vs material temperature capabilities,Plot Value and distinguish sensor/material categories
+Chart 7,Scatter / dumbbell,Incident_Stats + Fire_Environment,Real fire response window vs flashover window,Use England dwelling response time vs modern flashover times

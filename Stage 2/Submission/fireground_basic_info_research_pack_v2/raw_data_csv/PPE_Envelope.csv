@@ -1,0 +1,4 @@
+﻿Category,Item,Metric,Value,Unit,Notes,Source_ID,Source_Title,Source_URL
+Turnout gear,NFPA 1971 requirement,Minimum TPP rating,35,cal/cm²,Firefighters' turnout gear minimum TPP rating,S14,DuPont Nomex Fiber Technical Guide,https://www.dupont.com/content/dam/dupont/amer/us/en/personal-protection/public/documents/en/Nomex%28R%29%20Fiber%20Technical%20Guide.pdf
+TPP test,Combined convective/radiant source,Heat flux,2,cal/cm²-sec,Equivalent to about 84 kW/m²,S14,DuPont Nomex Fiber Technical Guide,https://www.dupont.com/content/dam/dupont/amer/us/en/personal-protection/public/documents/en/Nomex%28R%29%20Fiber%20Technical%20Guide.pdf
+PPE durability / thermal caution,Facepieces / SCBA,Thermal degradation in incidents,1,qualitative,NIST notes SCBA facepieces have degraded or melted in some fatality/injury cases,S31,NIST Personal Protective Equipment page,https://www.nist.gov/el/fire-research-division-73300/firegov-fire-service/personal-protective-equipment

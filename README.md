@@ -35,3 +35,14 @@ Goal: enable resilient situational awareness in low-visibility, GPS-denied fireg
 ## Team
 - Maintainer/Editor: <Your Name>
 - Contributors: <Member A>, <Member B>, <Member C>
+
+## Local project materials
+
+- `Stage 1/`: research, surveys, proposals, and references.
+- `Stage 2/ground-station/`: ground station application.
+- `Stage 2/vulcan-ark-site/`: project website.
+- `Stage 2/vulcan-ark-ugv/`: vehicle design, electronics, firmware, and documentation.
+- `Stage 2/PPT_slides/`: presentation source and supporting resources.
+- `Stage 2/Submission/`: submission materials.
+
+Large presentation videos and downloaded third-party CAD/source archives are excluded from Git. Review third-party licenses and personal information before publishing project documents.

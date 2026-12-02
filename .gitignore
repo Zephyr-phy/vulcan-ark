@@ -205,3 +205,21 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Vulcan Ark local dependencies and large source media
+**/.venv/
+**/node_modules/
+**/.next/
+**/.vscode/
+**/.env
+**/.env.*
+!**/.env.example
+**/secrets.h
+**/*credentials*.json
+Stage 2/vulcan-ark-ugv/2_model_library/downloaded_cad/
+Stage 2/PPT_slides/resources/videos/
+Stage 2/PPT_slides/resources/sounds/
+~$*
+Stage 2/vulcan-ark-ugv/cad_manifest.txt
+Stage 2/vulcan-ark-ugv/cad_recent.txt
+Stage 2/vulcan-ark-ugv/folder_tree.txt

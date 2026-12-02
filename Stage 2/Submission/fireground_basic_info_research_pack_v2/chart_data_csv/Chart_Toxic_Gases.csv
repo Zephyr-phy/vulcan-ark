@@ -1,0 +1,8 @@
+﻿Chart-ready data: IDLH toxic gas thresholds,,,,
+,,,,
+Gas,IDLH (ppm),Source,URL,Note
+CO,=Smoke_Toxic_Gases!D2,=Smoke_Toxic_Gases!H2,=Smoke_Toxic_Gases!I2,Carbon monoxide
+HCN,=Smoke_Toxic_Gases!D3,=Smoke_Toxic_Gases!H3,=Smoke_Toxic_Gases!I3,Hydrogen cyanide
+HCl,=Smoke_Toxic_Gases!D4,=Smoke_Toxic_Gases!H4,=Smoke_Toxic_Gases!I4,Hydrogen chloride
+HF,=Smoke_Toxic_Gases!D5,=Smoke_Toxic_Gases!H5,=Smoke_Toxic_Gases!I5,Hydrogen fluoride
+H2S,=Smoke_Toxic_Gases!D6,=Smoke_Toxic_Gases!H6,=Smoke_Toxic_Gases!I6,Hydrogen sulfide

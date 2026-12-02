@@ -1,0 +1,6 @@
+﻿Chart-ready data: modern vs legacy flashover timing,,,,,
+,,,,,
+Scenario,Minutes,Unit,Source,URL,Comment
+Modern residential fire,=Fire_Environment!D5,=Fire_Environment!E5,=Fire_Environment!H5,=Fire_Environment!I5,All modern rooms in UL testing reached flashover in under 5 minutes
+Fastest legacy residential fire,=Fire_Environment!D6,=Fire_Environment!E6,=Fire_Environment!H6,=Fire_Environment!I6,Fastest legacy room took just over 29 minutes
+Modern fire environment (FSRI note),=Fire_Environment!D16,=Fire_Environment!E16,=Fire_Environment!H16,=Fire_Environment!I16,Operational teaching point

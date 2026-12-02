@@ -1,0 +1,11 @@
+﻿Not costed in this report,
+Reason: user requested optional items be excluded.,
+,
+Module / Part,Why excluded
+UAV platform,User asked for UGV design-based costing; UAV not included in this hardware BOM.
+Website / app / server deployment,"Software / service layer, outside current hardware BOM."
+Wearable firefighter device,Optional / later adjacent tool in ranked roadmap.
+Fire warning device + building safety testing system,Explicitly optional in prior drafting.
+Business app / emergency mobile app,Not part of UGV prototype hardware.
+Dedicated comms back-end / SIM data plan,Communication-system scope not in the two PPTs + UGV core BOM.
+Labour / machining hours / shipping / customs,Not included in hardware-only BOM; contingency partly absorbs small overruns.

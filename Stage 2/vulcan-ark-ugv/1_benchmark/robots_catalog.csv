@@ -1,0 +1,9 @@
+Platform,Type,Drive,What we copy (3 bullets),CAD availability,Where CAD goes,Main source link
+Rosenbauer RTE,Firefighting UGV,Tracks,"low profile; modular payload; robust remote control",No,,"(paste official page link)"
+Shark Robotics COLOSSUS,Firefighting UGV,Tracks,"modular mission kits; ruggedized body; long operation workflow",No,,"(paste official page link)"
+THERMITE RS3,Firefighting UGV,Tracks,"high power platform; hose/water integration layout; operator workflow",No,,"(paste datasheet/news link)"
+Clearpath Husky,Research UGV,Wheels,"payload deck standardization; ROS-friendly integration; clean mech layout",Maybe (vendor 3D),2_model_library/downloaded_cad/vendor_formats/husky/,"(paste husky 3D model page)"
+TurtleBot3,Education UGV,Wheels,"sensor stacking; fast ROS bring-up; easy BOM",Yes (vendor files),2_model_library/downloaded_cad/vendor_formats/turtlebot3/,"(paste robotis download page)"
+NASA JPL Open Source Rover,Open-source rover,Wheels,"open BOM thinking; chassis proportions; easy iteration",Yes (open-source),2_model_library/downloaded_cad/open_source_repos/nasa-jpl_open-source-rover/,"https://github.com/nasa-jpl/open-source-rover"
+Sawppy Rover,Open-source rover,Wheels,"suspension module; community-tested assembly; parts reuse",Yes (open-source),2_model_library/downloaded_cad/open_source_repos/sawppy_rover/,"https://github.com/Roger-random/Sawppy_Rover"
+GrabCAD tracked chassis (pick one),Community CAD,Tracks,"tracked geometry; skid-steer layout; door-width packaging",Yes (community),2_model_library/downloaded_cad/vendor_formats/grabcad_tracked/,"(paste grabcad link you choose)"

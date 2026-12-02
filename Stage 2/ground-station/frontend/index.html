@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ground Station</title>
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-title">GROUND STATION</div>
+          <div class="brand-sub">Local / Real-time</div>
+        </div>
+
+        <div class="layer-list" id="layerList"></div>
+
+        <div class="hint">
+          快捷键：1-4 切层 · V 切视图 · 滚轮缩放 · 拖拽平移
+        </div>
+      </aside>
+
+      <main class="stage">
+        <div class="stage-topbar">
+          <div class="toolbar" id="viewToolbar">
+            <button class="tool-btn active" data-view="A">视图A · 单层</button>
+            <button class="tool-btn" data-view="B">视图B · 叠加</button>
+            <button class="tool-btn" data-view="C">视图C · 四宫格</button>
+          </div>
+
+          <div class="pill" id="connPill">WS: connecting…</div>
+          <div class="pill" id="tsPill">Last: --</div>
+          <div class="pill" id="layerPill">Layer: --</div>
+          <div class="pill" id="viewPill">View: A</div>
+        </div>
+
+        <div class="viewport" id="viewport">
+
+          <div class="quad-grid" id="quadGrid">
+            <div class="quad-cell" data-layer="passability"></div>
+            <div class="quad-cell" data-layer="hazards"></div>
+            <div class="quad-cell" data-layer="team"></div>
+            <div class="quad-cell" data-layer="victims"></div>
+          </div>
+
+          <!-- 四宫格标注与分割线（仅视图C显示） -->
+          <div class="quad-overlay" id="quadOverlay">
+            <div class="q q-tl">[1] Passability</div>
+            <div class="q q-tr">[2] Hazards</div>
+            <div class="q q-bl">[3] Team</div>
+            <div class="q q-br">[4] Victim+Trust</div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
